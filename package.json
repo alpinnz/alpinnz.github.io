@@ -30,7 +30,7 @@
     "@valfuse-node/react": "^0.4.0",
     "@valfuse-node/validation": "^0.1.0",
     "framer-motion": "^12.43.0",
-    "next": "16.4.2",
+    "next": "16.5.1",
     "pdfkit": "^0.20.2",
     "react": "19.3.0",
     "react-dom": "19.3.0"
@@ -43,7 +43,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.4.2",
+    "eslint-config-next": "16.5.1",
     "gh-pages": "^6.3.0",
     "tailwindcss": "^4.3.3",
     "typescript": "^5"
