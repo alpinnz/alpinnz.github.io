@@ -32,6 +32,7 @@ type PortfolioItem = {
   liveUrl?: string
   repoUrl?: string
   webUrl?: string
+  websiteLinks?: { label: string; url: string }[]
   playStoreUrl?: string
   appStoreUrl?: string
 }
@@ -466,6 +467,17 @@ export function Portfolio(): React.ReactElement {
                             {translations.website_label}
                           </a>
                         )}
+                        {selectedItem.websiteLinks?.map((website) => (
+                          <a
+                            key={website.url}
+                            href={website.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="px-4 py-2 bg-gradient-to-r from-purple-500 to-purple-600 text-white rounded-lg hover:from-purple-600 hover:to-purple-700 transition"
+                          >
+                            {website.label}
+                          </a>
+                        ))}
                         {selectedItem.playStoreUrl && (
                           <a
                             href={selectedItem.playStoreUrl}

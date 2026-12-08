@@ -36,6 +36,72 @@
   "app_store_label": "App Store",
   "items": {
     "0": {
+      "title": "Aqilova Platform",
+      "descriptions": "A modular Indonesian business platform connecting a product portal with Finance Management (FMS) and Human Resources (HRIS).",
+      "details": "The main portal provides environment-aware navigation, while FMS and HRIS own separate product workflows and APIs. FMS combines a React/Vite client with a Node.js/Express API, PostgreSQL through Sequelize, Redis, OpenAPI contracts, and S3-compatible object storage. HRIS combines a React/Vite client with a Go/Gin API, PostgreSQL through GORM, Redis, Firebase integrations, and a separate Node.js/Socket.IO realtime bridge. Shared React and Flutter design-system packages keep the products visually consistent. Docker Compose manages PostgreSQL, Redis, and RustFS; Nginx Proxy Manager and Cloudflare Tunnel route the public hosts.",
+      "features": {
+        "0": "Main portal: Next.js App Router, React, TypeScript, and Tailwind CSS 4 power a localized landing page with environment-aware module navigation.",
+        "1": "FMS: React 19 and Vite 8 frontend; Node.js 26 and Express 5 API using PostgreSQL with Sequelize, Redis, OpenAPI, and the AWS S3 SDK for RustFS storage.",
+        "2": "HRIS: React 18 and Vite 5 frontend with TanStack Query, TanStack Table, and Firebase; Go 1.22 and Gin API using PostgreSQL with GORM and Redis, plus a Node.js and Socket.IO realtime bridge.",
+        "3": "Shared UI: Aqilova Design System provides React and Tailwind CSS 4 components alongside Dart and Flutter Material 3 widgets, documented with Storybook and Widgetbook.",
+        "4": "Platform operations: Docker Compose runs PostgreSQL 17, Redis 8, and RustFS; Nginx Proxy Manager and Cloudflare Tunnel provide public ingress and subdomain routing."
+      },
+      "thumbnail": "/portfolio/aqilova-platform/aqilova-platform.svg",
+      "gallery": {
+        "0": "/portfolio/aqilova-platform/aqilova-platform.svg"
+      },
+      "category": "fullstack",
+      "techStack": {
+        "0": "Next.js 16",
+        "1": "React 18 & 19",
+        "2": "TypeScript",
+        "3": "Vite 5 & 8",
+        "4": "React Router 6 & 7",
+        "5": "Tailwind CSS 4",
+        "6": "Zustand",
+        "7": "TanStack Query",
+        "8": "TanStack Table",
+        "9": "Node.js",
+        "10": "Express 5",
+        "11": "Go 1.22",
+        "12": "Gin",
+        "13": "PostgreSQL",
+        "14": "Sequelize",
+        "15": "GORM",
+        "16": "Redis",
+        "17": "Firebase",
+        "18": "Socket.IO",
+        "19": "AWS SDK for S3",
+        "20": "RustFS",
+        "21": "Aqilova Design System",
+        "22": "Flutter",
+        "23": "Dart",
+        "24": "Material 3",
+        "25": "Storybook",
+        "26": "Widgetbook",
+        "27": "OpenAPI",
+        "28": "Valfuse Localization",
+        "29": "Docker Compose",
+        "30": "Nginx Proxy Manager",
+        "31": "Cloudflare Tunnel"
+      },
+      "created_at": "2026-12-09",
+      "websiteLinks": {
+        "0": {
+          "label": "aqilova.my.id",
+          "url": "https://aqilova.my.id"
+        },
+        "1": {
+          "label": "fms.aqilova.my.id",
+          "url": "https://fms.aqilova.my.id"
+        },
+        "2": {
+          "label": "hris.aqilova.my.id",
+          "url": "https://hris.aqilova.my.id"
+        }
+      }
+    },
+    "1": {
       "title": "React App Boilerplate",
       "descriptions": "A modular React starter for authentication, account, user, role, and service status flows, with Indonesian and English localization.",
       "details": "This Vite single-page app demonstrates a reusable React and TypeScript structure. It includes example modules for sign-in, registration, account management, users, roles, and service health. A configurable REST API client connects the UI to a separate backend; the repository does not include a backend.",
@@ -69,7 +135,7 @@
       "created_at": "2026-11-08",
       "repoUrl": "https://github.com/alpinnz/react-app-boilerplate"
     },
-    "1": {
+    "2": {
       "title": "Express REST API Boilerplate",
       "descriptions": "An Express 5 and TypeScript API starter with PostgreSQL, authentication, user and role management, and OpenAPI documentation.",
       "details": "This REST API boilerplate organizes Health, Auth, Users, and Roles into domain-based modules. It uses Sequelize migrations with PostgreSQL, hashed session tokens with refresh-token rotation, and role-level authorization. The v1 API contract is documented with OpenAPI, with Docker workflows for local development and deployment.",
@@ -96,7 +162,7 @@
       "created_at": "2026-10-27",
       "repoUrl": "https://github.com/alpinnz/express-rest-api-boilerplate"
     },
-    "2": {
+    "3": {
       "title": "Valfuse Node",
       "descriptions": "A TypeScript toolkit for forms, validation, and localization across React, Vue, Express, and Node.js.",
       "details": "Valfuse Node brings shared form behavior, validation, localization, and code generation into one modular toolkit. Its core works across frameworks, with dedicated integrations for React, Vue, and Express.",
@@ -123,7 +189,7 @@
       "webUrl": "https://www.npmjs.com/org/valfuse-node",
       "repoUrl": "https://github.com/alpinnz/valfuse-node"
     },
-    "3": {
+    "4": {
       "title": "localization_gen",
       "descriptions": "Generates type-safe translations for Flutter apps from modular JSON files.",
       "details": "This Dart tool turns modular JSON translations into typed Flutter APIs. It supports nested keys, placeholders, plural and context variants, and watch mode, helping teams catch missing translations during development.",
@@ -143,7 +209,7 @@
       "liveUrl": "https://pub.dev/packages/localization_gen",
       "repoUrl": "https://github.com/alpinnz/localization_gen"
     },
-    "4": {
+    "5": {
       "title": "automation_keys_gen",
       "descriptions": "Keeps Flutter UI test identifiers consistent through CLI checks and generated documentation.",
       "details": "This Flutter package gives developers and QA teams one naming pattern for UI test keys. A CLI checks keys and generates documentation, making automated tests easier to maintain as an app grows.",
@@ -163,7 +229,7 @@
       "liveUrl": "https://pub.dev/packages/automation_keys_gen",
       "repoUrl": "https://github.com/alpinnz/automation_keys_gen"
     },
-    "5": {
+    "6": {
       "title": "idle_activity_detector",
       "descriptions": "Detects when users become inactive in Flutter apps, with configurable timeouts and web input support.",
       "details": "This Flutter package detects activity and inactivity across platforms. On the web, it watches mouse, keyboard, scroll, and touch input. Apps can use it for session warnings or automatic logout.",
@@ -181,7 +247,7 @@
       "created_at": "2025-12-24",
       "liveUrl": "https://pub.dev/packages/idle_activity_detector"
     },
-    "6": {
+    "7": {
       "title": "Frontend Input Sanitization Study",
       "descriptions": "Tests safe HTML rendering in React and Flutter against more than 60 XSS attack examples.",
       "details": "This study compares HTML sanitization in React and Flutter. The repository includes working demos and automated tests using a shared set of more than 60 XSS examples, showing how each platform treats unsafe content.",
@@ -205,7 +271,7 @@
       "created_at": "2025-10-17",
       "repoUrl": "https://github.com/alpinnz/research-sanitazion-frontend"
     },
-    "7": {
+    "8": {
       "title": "Hono REST API Starter",
       "descriptions": "A TypeScript API starter with authentication, PostgreSQL access, and build scripts.",
       "details": "Built with Bun, Hono, Prisma, and PostgreSQL, this starter separates routes, controllers, and services. It includes basic account flows and documents environment setup, database migrations, and release steps.",
@@ -230,7 +296,7 @@
       "created_at": "2025-11-28",
       "repoUrl": "https://github.com/alpinnz/hono-rest-api-boilerplate"
     },
-    "8": {
+    "9": {
       "title": "Firebase Google Sign-In Study",
       "descriptions": "A Flutter study of Google Sign-In on web and Android, including fallback and error handling.",
       "details": "This study documents how Google sign-in becomes a Firebase session on Flutter web and Android. It covers web popup and redirect flows, Android sign-in, authentication state, and common setup issues.",
@@ -254,7 +320,7 @@
       "created_at": "2025-10-24",
       "repoUrl": "https://github.com/alpinnz/research/tree/master/research_firebase_google"
     },
-    "9": {
+    "10": {
       "title": "Bukit Delight Cafe Ordering System",
       "descriptions": "A cafe ordering system that groups menu items by sales patterns using k-means.",
       "details": "This academic web app supports customer orders, cashier operations, and administration. It also uses k-means clustering to group menu items by sales performance.",
@@ -278,7 +344,7 @@
       "created_at": "2020-11-10",
       "repoUrl": "https://github.com/alpinnz/bukit-delight-node"
     },
-    "10": {
+    "11": {
       "title": "HORA Pro",
       "descriptions": "A mobile app for employee attendance, location-based check-ins, leave requests, and team chat.",
       "details": "HORA Pro supports location-based check-in and check-out with selfie verification. Employees can also request leave, chat with their team, and view attendance reports.",
@@ -298,7 +364,7 @@
       "created_at": "2025-01-01",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.hora.apppro&hl=en"
     },
-    "11": {
+    "12": {
       "title": "Go REST API Boilerplate",
       "descriptions": "A Go API starter with authentication, PostgreSQL, Redis sessions, and API documentation.",
       "details": "This starter provides a modular Go API with JWT authentication, PostgreSQL, Redis-backed sessions, WebSockets, and generated API docs. Docker setup and environment configuration support local development and deployment.",

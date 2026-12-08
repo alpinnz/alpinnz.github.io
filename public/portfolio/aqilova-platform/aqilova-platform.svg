@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title description">
+  <title id="title">Aqilova Platform</title>
+  <desc id="description">A portfolio illustration connecting the Aqilova portal, Finance Management System, and HRIS.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10162d"/>
+      <stop offset="1" stop-color="#123d4a"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#background)" d="M0 0h1200v675H0z"/>
+  <circle cx="170" cy="108" r="265" fill="#2dd4bf" opacity=".06"/>
+  <circle cx="1038" cy="570" r="335" fill="#60a5fa" opacity=".08"/>
+  <text x="72" y="86" fill="#5eead4" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4">AQILOVA BUSINESS PLATFORM</text>
+  <text x="72" y="190" fill="#fff" font-family="Arial,sans-serif" font-size="57" font-weight="700">Connected</text>
+  <text x="72" y="254" fill="#fff" font-family="Arial,sans-serif" font-size="57" font-weight="700">business</text>
+  <text x="72" y="318" fill="#fff" font-family="Arial,sans-serif" font-size="57" font-weight="700">operations.</text>
+  <text x="75" y="378" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="20">One portal for finance and people workflows.</text>
+  <rect x="72" y="418" width="242" height="42" rx="21" fill="#5eead4" opacity=".12" stroke="#5eead4" stroke-opacity=".55"/>
+  <text x="95" y="445" fill="#ccfbf1" font-family="Arial,sans-serif" font-size="15" font-weight="700">PORTAL | FMS | HRIS</text>
+  <path d="M72 548h390" stroke="#fff" stroke-opacity=".16"/>
+  <text x="72" y="582" fill="#94a3b8" font-family="Arial,sans-serif" font-size="14" letter-spacing="1">NEXT.JS | REACT | NODE.JS | GO</text>
+  <rect x="577" y="72" width="555" height="145" rx="22" fill="#17233b" stroke="#5eead4" stroke-opacity=".36" stroke-width="2"/>
+  <circle cx="614" cy="111" r="8" fill="#5eead4"/>
+  <text x="638" y="118" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="17" font-weight="700">AQILOVA PORTAL</text>
+  <text x="610" y="157" fill="#fff" font-family="Arial,sans-serif" font-size="25" font-weight="700">A clear entry point</text>
+  <text x="610" y="187" fill="#a8b5c8" font-family="Arial,sans-serif" font-size="16">aqilova.my.id</text>
+  <rect x="577" y="250" width="555" height="145" rx="22" fill="#17233b" stroke="#60a5fa" stroke-opacity=".35" stroke-width="2"/>
+  <rect x="608" y="281" width="52" height="52" rx="15" fill="#60a5fa" opacity=".16"/>
+  <path d="M624 317v-15m10 15v-25m10 25v-9" stroke="#93c5fd" stroke-width="4" stroke-linecap="round"/>
+  <text x="680" y="294" fill="#93c5fd" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1">FINANCE MANAGEMENT</text>
+  <text x="680" y="329" fill="#fff" font-family="Arial,sans-serif" font-size="24" font-weight="700">FMS</text>
+  <text x="680" y="364" fill="#a8b5c8" font-family="Arial,sans-serif" font-size="16">fms.aqilova.my.id</text>
+  <rect x="577" y="428" width="555" height="145" rx="22" fill="#17233b" stroke="#c084fc" stroke-opacity=".35" stroke-width="2"/>
+  <rect x="608" y="459" width="52" height="52" rx="15" fill="#c084fc" opacity=".16"/>
+  <circle cx="627" cy="477" r="7" fill="#d8b4fe"/>
+  <circle cx="643" cy="480" r="6" fill="#d8b4fe" opacity=".8"/>
+  <path d="M616 500c1-8 5-12 11-12s10 4 11 12m0-13c5 0 8 4 9 10" fill="none" stroke="#d8b4fe" stroke-width="3" stroke-linecap="round"/>
+  <text x="680" y="472" fill="#d8b4fe" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1">HUMAN RESOURCES</text>
+  <text x="680" y="507" fill="#fff" font-family="Arial,sans-serif" font-size="24" font-weight="700">HRIS</text>
+  <text x="680" y="542" fill="#a8b5c8" font-family="Arial,sans-serif" font-size="16">hris.aqilova.my.id</text>
+</svg>
