@@ -44,5 +44,7 @@ next-env.d.ts
 
 .idea
 .vscode
-.codex
-AGENTS.md
+.codex/*
+!.codex/rules/
+.codex/rules/*
+!.codex/rules/*.md
