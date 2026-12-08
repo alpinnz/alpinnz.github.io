@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,3378,a=>{a.q("/_next/static/media/sRGB_IEC61966_2_1.1iebxwmttmmy4.icc")},79525,a=>{a.v(a=>Promise.resolve().then(()=>a(12176)))}]);
